@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{D2ABAB84-BF74-430A-B69E-9DC6D40DDA17}") = "CuboDonaldMD", "CuboDonaldMD.dwproj", "{E11DC0B4-B66B-F43A-E126-34B9A02FA092}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E11DC0B4-B66B-F43A-E126-34B9A02FA092}.Development|Default.ActiveCfg = Development
+		{E11DC0B4-B66B-F43A-E126-34B9A02FA092}.Development|Default.Build.0 = Development
+		{E11DC0B4-B66B-F43A-E126-34B9A02FA092}.Development|Default.Deploy.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B40DF381-9564-4241-B81C-B502E5533CDB}
+	EndGlobalSection
+EndGlobal
